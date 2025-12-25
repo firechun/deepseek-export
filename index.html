@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>DeepSeek导出工具</title>
+    <style>
+        body { font-family: Arial; text-align: center; padding: 50px; }
+        .bookmarklet { 
+            display: inline-block; 
+            background: #10a37f; 
+            color: white; 
+            padding: 15px 30px; 
+            text-decoration: none; 
+            border-radius: 8px; 
+            font-size: 18px; 
+            margin: 20px; 
+            box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+        }
+        .instructions { text-align: left; max-width: 600px; margin: 0 auto; }
+    </style>
+</head>
+<body>
+    <h1>DeepSeek对话导出工具</h1>
+    
+    <p>拖动下面的链接到书签栏：</p>
+    
+    <a class="bookmarklet" href="javascript:(function(){const s=document.createElement('script');s.src='https://your-username.github.io/deepseek-export/bookmarklet.js';document.body.appendChild(s);})();">
+        导出DeepSeek对话
+    </a>
+    
+    <div class="instructions">
+        <h3>使用方法：</h3>
+        <ol>
+            <li>将上面的链接拖到浏览器书签栏</li>
+            <li>打开 <a href="https://chat.deepseek.com">chat.deepseek.com</a></li>
+            <li>点击书签栏中的"导出DeepSeek对话"</li>
+            <li>在弹出的窗口中选择选项并导出</li>
+        </ol>
+    </div>
+</body>
+</html>
